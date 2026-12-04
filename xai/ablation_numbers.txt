@@ -1,0 +1,14 @@
+=== ABLATION RESULTS (Proposed vs No-Gate) ===
+
+Subset: master_enriched
+  - proposed        | Accuracy: 69.00% | Macro-F1: 0.6861
+  - proposed_nogate | Accuracy: 68.66% | Macro-F1: 0.6832
+
+Subset: SemanticSwap
+  - proposed        | Accuracy: 51.88% | Macro-F1: 0.4236
+  - proposed_nogate | Accuracy: 50.00% | Macro-F1: 0.3333
+
+Subset: RandomSwap
+  - proposed        | Accuracy: 48.67% | Macro-F1: 0.4407
+  - proposed_nogate | Accuracy: 50.00% | Macro-F1: 0.3333
+

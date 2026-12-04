@@ -1,0 +1,18 @@
+**XLM-RoBERTa and EfficientNet-B0 Experiments**
+
+This notebook contains my implementation and training experiments for two baseline models in the Bangla Fake News Detection project.
+
+**Models:**
+1. XLM-RoBERTa – Text-based fake news classification.
+2. EfficientNet-B0 – Image-based fake news classification.
+
+**Environment:** Google Colab and PyTorch.
+
+**Work completed:**
+- Prepared and trained the assigned models.
+- Conducted experiments on the assigned dataset subsets.
+- Saved model checkpoints in Google Drive.
+
+**Pending:**
+- Complete the remaining EfficientNet evaluation.
+- Verify and document XAI explanations for the assigned models.
